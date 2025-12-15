@@ -1,0 +1,11 @@
+-- UPDATE
+
+-- UPDATE COMMAND IS USED FOR UPDATE A DATA IN THE TABLE
+
+-- SYNTAX
+
+-- UPDATE TABLE_NAME SET COL_NAME = "LOCATION"AS
+
+SELECT * FROM students;
+
+UPDATE students SET std_name = "rose" where std_id = 100;
